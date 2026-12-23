@@ -1,0 +1,28 @@
+{
+  "client": "Silveroak Regional Bank",
+  "extraction": [
+    "SRB_Master_Services_Agreement_2022.pdf",
+    "SRB_Amendment_No_1_-_ACH_Volume_Tiers_2023.pdf",
+    "SRB_Amendment_No_2_-_Fraud_API_Bundle_2025.pdf",
+    "SRB_Purchase_Order_-_PO-2023-145_2023.pdf",
+    "SRB_Purchase_Order_-_PO-2024-390_2024.pdf",
+    "SRB_License_Agreement_-_Core_Platform_2022.pdf",
+    "SRB_Statement_of_Work_-_Branch_Conversion_2022.pdf",
+    "SRB_Order_Form_-_mRDC_Add-On_2023.pdf",
+    "SRB_Order_Form_-_Annual_Support_2024.pdf",
+    "SRB_Renewal_Notice_-_Service_Term_2025.pdf"
+  ],
+  "cpi": [
+    "SRB_Master_Services_Agreement_2022.pdf",
+    "SRB_Amendment_No_1_-_ACH_Volume_Tiers_2023.pdf",
+    "SRB_Amendment_No_2_-_Fraud_API_Bundle_2025.pdf"
+  ],
+  "termination": [
+    "SRB_Master_Services_Agreement_2022.pdf",
+    "SRB_Amendment_No_1_-_ACH_Volume_Tiers_2023.pdf",
+    "SRB_Amendment_No_2_-_Fraud_API_Bundle_2025.pdf"
+  ],
+  "mnr_template": [
+    "SRB_Master_Services_Agreement_2022.pdf"
+  ]
+}

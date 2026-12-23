@@ -1,0 +1,18 @@
+# BillOS API & Portfolio Demo Runtime Dependencies
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+openai>=1.0.0
+httpx>=0.27.0
+tenacity>=8.0.0
+python-dotenv>=1.0.0
+python-dateutil>=2.8.2
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+xlsxwriter>=3.0.0
+pymupdf>=1.24.0
+Pillow>=10.0.0
+plotly>=5.0.0
+pydantic>=2.0.0
+rapidfuzz>=3.0.0

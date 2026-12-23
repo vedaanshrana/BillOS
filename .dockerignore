@@ -1,0 +1,14 @@
+.git
+node_modules
+frontend/node_modules
+frontend/dist
+backend/__pycache__
+backend/**/__pycache__
+backend/.env
+backend/server_settings.json
+backend/Feedbacks
+*.pyc
+.venv
+venv
+.DS_Store
+Thumbs.db

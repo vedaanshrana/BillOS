@@ -1,0 +1,23 @@
+{
+  "client": "Pinecrest Savings Bank",
+  "extraction": [
+    "PSB_Master_Services_Agreement_2023.pdf",
+    "PSB_Amendment_No_1_-_Bill_Pay_Rates_2024.pdf",
+    "PSB_Purchase_Order_-_PO-2023-087_2023.pdf",
+    "PSB_Purchase_Order_-_PO-2025-019_2025.pdf",
+    "PSB_License_Agreement_-_Fraud_Alerts_2023.pdf",
+    "PSB_Statement_of_Work_-_Treasury_Setup_2023.pdf",
+    "PSB_Order_Form_-_eStatements_2024.pdf"
+  ],
+  "cpi": [
+    "PSB_Master_Services_Agreement_2023.pdf",
+    "PSB_Amendment_No_1_-_Bill_Pay_Rates_2024.pdf"
+  ],
+  "termination": [
+    "PSB_Master_Services_Agreement_2023.pdf",
+    "PSB_Amendment_No_1_-_Bill_Pay_Rates_2024.pdf"
+  ],
+  "mnr_template": [
+    "PSB_Master_Services_Agreement_2023.pdf"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "client": "Crestline Federal Credit Union",
+  "extraction": [
+    "CFCU_Master_Services_Agreement_2021.pdf",
+    "CFCU_Amendment_No_1_-_Mobile_RDC_Pricing_2022.pdf",
+    "CFCU_Amendment_No_2_-_Card_Processing_Update_2023.pdf",
+    "CFCU_Amendment_No_3_-_CPI_Cap_Revision_2025.pdf",
+    "CFCU_Purchase_Order_-_PO-2022-109_2022.pdf",
+    "CFCU_Purchase_Order_-_PO-2024-214_2024.pdf",
+    "CFCU_License_Agreement_-_API_Gateway_2023.pdf",
+    "CFCU_License_Agreement_-_BSAAML_Suite_2022.pdf",
+    "CFCU_Statement_of_Work_-_Data_Migration_2021.pdf",
+    "CFCU_Order_Form_-_Digital_Onboarding_2023.pdf",
+    "CFCU_Order_Form_-_Premier_Support_2024.pdf",
+    "CFCU_Renewal_Notice_-_Annual_Extension_2024.pdf"
+  ],
+  "cpi": [
+    "CFCU_Master_Services_Agreement_2021.pdf",
+    "CFCU_Amendment_No_1_-_Mobile_RDC_Pricing_2022.pdf",
+    "CFCU_Amendment_No_2_-_Card_Processing_Update_2023.pdf",
+    "CFCU_Amendment_No_3_-_CPI_Cap_Revision_2025.pdf"
+  ],
+  "termination": [
+    "CFCU_Master_Services_Agreement_2021.pdf",
+    "CFCU_Amendment_No_1_-_Mobile_RDC_Pricing_2022.pdf",
+    "CFCU_Amendment_No_2_-_Card_Processing_Update_2023.pdf",
+    "CFCU_Amendment_No_3_-_CPI_Cap_Revision_2025.pdf"
+  ],
+  "mnr_template": [
+    "CFCU_Master_Services_Agreement_2021.pdf"
+  ]
+}

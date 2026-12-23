@@ -1,0 +1,4 @@
+# Optional heavy ML / offline extraction dependencies (not needed for hosted demo)
+sentence-transformers>=2.2.0
+scikit-learn>=1.3.0
+pytesseract>=0.3.10

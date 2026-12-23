@@ -1,0 +1,27 @@
+{
+  "client": "Harborview Community Bank",
+  "extraction": [
+    "HCB_Master_Services_Agreement_2022.pdf",
+    "HCB_Amendment_No_1_-_Digital_Expansion_2023.pdf",
+    "HCB_Amendment_No_2_-_RTP_Fee_Schedule_2024.pdf",
+    "HCB_Purchase_Order_-_PO-2023-041_2023.pdf",
+    "HCB_Purchase_Order_-_PO-2024-118_2024.pdf",
+    "HCB_License_Agreement_-_Risk_Suite_2022.pdf",
+    "HCB_Statement_of_Work_-_Core_Conversion_2022.pdf",
+    "HCB_Order_Form_-_Instant_Card_Kiosks_2024.pdf",
+    "HCB_Renewal_Notice_-_2025_Term_2025.pdf"
+  ],
+  "cpi": [
+    "HCB_Master_Services_Agreement_2022.pdf",
+    "HCB_Amendment_No_1_-_Digital_Expansion_2023.pdf",
+    "HCB_Amendment_No_2_-_RTP_Fee_Schedule_2024.pdf"
+  ],
+  "termination": [
+    "HCB_Master_Services_Agreement_2022.pdf",
+    "HCB_Amendment_No_1_-_Digital_Expansion_2023.pdf",
+    "HCB_Amendment_No_2_-_RTP_Fee_Schedule_2024.pdf"
+  ],
+  "mnr_template": [
+    "HCB_Master_Services_Agreement_2022.pdf"
+  ]
+}

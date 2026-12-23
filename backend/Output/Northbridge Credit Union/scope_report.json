@@ -1,0 +1,34 @@
+{
+  "client": "Northbridge Credit Union",
+  "extraction": [
+    "NCU_Master_Services_Agreement_2020.pdf",
+    "NCU_Amendment_No_1_-_Legacy_Fee_Alignment_2021.pdf",
+    "NCU_Amendment_No_2_-_Open_Banking_Addendum_2023.pdf",
+    "NCU_Amendment_No_3_-_Security_SLA_Update_2024.pdf",
+    "NCU_Purchase_Order_-_PO-2022-054_2022.pdf",
+    "NCU_Purchase_Order_-_PO-2023-302_2023.pdf",
+    "NCU_Purchase_Order_-_PO-2025-061_2025.pdf",
+    "NCU_License_Agreement_-_Digital_Banking_2020.pdf",
+    "NCU_License_Agreement_-_Treasury_Suite_2023.pdf",
+    "NCU_Statement_of_Work_-_Core_Upgrade_2021.pdf",
+    "NCU_Statement_of_Work_-_RTP_Integration_2024.pdf",
+    "NCU_Order_Form_-_Debit_Issuing_2022.pdf",
+    "NCU_Order_Form_-_Compliance_Pack_2024.pdf",
+    "NCU_Renewal_Notice_-_2025_Extension_2025.pdf"
+  ],
+  "cpi": [
+    "NCU_Master_Services_Agreement_2020.pdf",
+    "NCU_Amendment_No_1_-_Legacy_Fee_Alignment_2021.pdf",
+    "NCU_Amendment_No_2_-_Open_Banking_Addendum_2023.pdf",
+    "NCU_Amendment_No_3_-_Security_SLA_Update_2024.pdf"
+  ],
+  "termination": [
+    "NCU_Master_Services_Agreement_2020.pdf",
+    "NCU_Amendment_No_1_-_Legacy_Fee_Alignment_2021.pdf",
+    "NCU_Amendment_No_2_-_Open_Banking_Addendum_2023.pdf",
+    "NCU_Amendment_No_3_-_Security_SLA_Update_2024.pdf"
+  ],
+  "mnr_template": [
+    "NCU_Master_Services_Agreement_2020.pdf"
+  ]
+}

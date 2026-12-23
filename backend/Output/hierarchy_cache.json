@@ -1,0 +1,2004 @@
+{
+  "Harborview Community Bank/HCB_Master_Services_Agreement_2022.pdf": {
+    "contract_type": "Master Services Agreement",
+    "signed_date": "2022-03-14",
+    "effective_date": "2022-03-14",
+    "extraction_confidence": "high",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_Amendment_No_1_-_Digital_Expansion_2023.pdf": {
+    "contract_type": "Amendment No. 1 - Digital Expansion",
+    "signed_date": "2023-05-02",
+    "effective_date": "2023-05-02",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_Amendment_No_2_-_RTP_Fee_Schedule_2024.pdf": {
+    "contract_type": "Amendment No. 2 - RTP & Fee Schedule",
+    "signed_date": "2024-09-18",
+    "effective_date": "2024-09-18",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_Purchase_Order_-_PO-2023-041_2023.pdf": {
+    "contract_type": "Purchase Order - PO-2023-041",
+    "signed_date": "2023-07-11",
+    "effective_date": "2023-07-11",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_Purchase_Order_-_PO-2024-118_2024.pdf": {
+    "contract_type": "Purchase Order - PO-2024-118",
+    "signed_date": "2024-11-04",
+    "effective_date": "2024-11-04",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_License_Agreement_-_Risk_Suite_2022.pdf": {
+    "contract_type": "License Agreement - Risk Suite",
+    "signed_date": "2022-06-20",
+    "effective_date": "2022-06-20",
+    "extraction_confidence": "high",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_Statement_of_Work_-_Core_Conversion_2022.pdf": {
+    "contract_type": "Statement of Work - Core Conversion",
+    "signed_date": "2022-04-01",
+    "effective_date": "2022-04-01",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_Order_Form_-_Instant_Card_Kiosks_2024.pdf": {
+    "contract_type": "Order Form - Instant Card Kiosks",
+    "signed_date": "2024-02-15",
+    "effective_date": "2024-02-15",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Real-Time Payments (RTP) Gateway"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Harborview Community Bank/HCB_Renewal_Notice_-_2025_Term_2025.pdf": {
+    "contract_type": "Renewal Notice - 2025 Term",
+    "signed_date": "2025-01-22",
+    "effective_date": "2025-01-22",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Harborview Community Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "HCB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Real-Time Payments (RTP) Gateway"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Master_Services_Agreement_2021.pdf": {
+    "contract_type": "Master Services Agreement",
+    "signed_date": "2021-10-08",
+    "effective_date": "2021-10-08",
+    "extraction_confidence": "high",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Amendment_No_1_-_Mobile_RDC_Pricing_2022.pdf": {
+    "contract_type": "Amendment No. 1 - Mobile RDC Pricing",
+    "signed_date": "2022-08-19",
+    "effective_date": "2022-08-19",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Amendment_No_2_-_Card_Processing_Update_2023.pdf": {
+    "contract_type": "Amendment No. 2 - Card Processing Update",
+    "signed_date": "2023-10-12",
+    "effective_date": "2023-10-12",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Real-Time Payments (RTP) Gateway"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Amendment_No_3_-_CPI_Cap_Revision_2025.pdf": {
+    "contract_type": "Amendment No. 3 - CPI Cap Revision",
+    "signed_date": "2025-02-04",
+    "effective_date": "2025-02-04",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Document Services",
+        "items": [
+          "eStatement & Notice Archival"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Purchase_Order_-_PO-2022-109_2022.pdf": {
+    "contract_type": "Purchase Order - PO-2022-109",
+    "signed_date": "2022-11-15",
+    "effective_date": "2022-11-15",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Document Services",
+        "items": [
+          "eStatement & Notice Archival"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Purchase_Order_-_PO-2024-214_2024.pdf": {
+    "contract_type": "Purchase Order - PO-2024-214",
+    "signed_date": "2024-06-27",
+    "effective_date": "2024-06-27",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_License_Agreement_-_API_Gateway_2023.pdf": {
+    "contract_type": "License Agreement - API Gateway",
+    "signed_date": "2023-03-03",
+    "effective_date": "2023-03-03",
+    "extraction_confidence": "high",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_License_Agreement_-_BSAAML_Suite_2022.pdf": {
+    "contract_type": "License Agreement - BSA/AML Suite",
+    "signed_date": "2022-01-17",
+    "effective_date": "2022-01-17",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Statement_of_Work_-_Data_Migration_2021.pdf": {
+    "contract_type": "Statement of Work - Data Migration",
+    "signed_date": "2021-11-22",
+    "effective_date": "2021-11-22",
+    "extraction_confidence": "high",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Order_Form_-_Digital_Onboarding_2023.pdf": {
+    "contract_type": "Order Form - Digital Onboarding",
+    "signed_date": "2023-08-09",
+    "effective_date": "2023-08-09",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Document Services",
+        "items": [
+          "eStatement & Notice Archival"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Order_Form_-_Premier_Support_2024.pdf": {
+    "contract_type": "Order Form - Premier Support",
+    "signed_date": "2024-01-15",
+    "effective_date": "2024-01-15",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Real-Time Payments (RTP) Gateway"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Crestline Federal Credit Union/CFCU_Renewal_Notice_-_Annual_Extension_2024.pdf": {
+    "contract_type": "Renewal Notice - Annual Extension",
+    "signed_date": "2024-12-01",
+    "effective_date": "2024-12-01",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Crestline Federal Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "CFCU_Master_Services_Agreement_2021.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Instant Card Issuance Kiosk Support"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Pinecrest Savings Bank/PSB_Master_Services_Agreement_2023.pdf": {
+    "contract_type": "Master Services Agreement",
+    "signed_date": "2023-01-19",
+    "effective_date": "2023-01-19",
+    "extraction_confidence": "high",
+    "parties": [
+      "Pinecrest Savings Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Pinecrest Savings Bank/PSB_Amendment_No_1_-_Bill_Pay_Rates_2024.pdf": {
+    "contract_type": "Amendment No. 1 - Bill Pay Rates",
+    "signed_date": "2024-04-08",
+    "effective_date": "2024-04-08",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Pinecrest Savings Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "PSB_Master_Services_Agreement_2023.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Document Services",
+        "items": [
+          "eStatement & Notice Archival"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Instant Card Issuance Kiosk Support"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Pinecrest Savings Bank/PSB_Purchase_Order_-_PO-2023-087_2023.pdf": {
+    "contract_type": "Purchase Order - PO-2023-087",
+    "signed_date": "2023-09-12",
+    "effective_date": "2023-09-12",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Pinecrest Savings Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "PSB_Master_Services_Agreement_2023.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Document Services",
+        "items": [
+          "eStatement & Notice Archival"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Pinecrest Savings Bank/PSB_Purchase_Order_-_PO-2025-019_2025.pdf": {
+    "contract_type": "Purchase Order - PO-2025-019",
+    "signed_date": "2025-02-28",
+    "effective_date": "2025-02-28",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Pinecrest Savings Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "PSB_Master_Services_Agreement_2023.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Instant Card Issuance Kiosk Support"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Pinecrest Savings Bank/PSB_License_Agreement_-_Fraud_Alerts_2023.pdf": {
+    "contract_type": "License Agreement - Fraud Alerts",
+    "signed_date": "2023-06-05",
+    "effective_date": "2023-06-05",
+    "extraction_confidence": "high",
+    "parties": [
+      "Pinecrest Savings Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "PSB_Master_Services_Agreement_2023.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Support",
+        "items": [
+          "Dedicated Premier Support Package"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Pinecrest Savings Bank/PSB_Statement_of_Work_-_Treasury_Setup_2023.pdf": {
+    "contract_type": "Statement of Work - Treasury Setup",
+    "signed_date": "2023-03-10",
+    "effective_date": "2023-03-10",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Pinecrest Savings Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "PSB_Master_Services_Agreement_2023.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Pinecrest Savings Bank/PSB_Order_Form_-_eStatements_2024.pdf": {
+    "contract_type": "Order Form - eStatements",
+    "signed_date": "2024-08-21",
+    "effective_date": "2024-08-21",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Pinecrest Savings Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "PSB_Master_Services_Agreement_2023.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Document Services",
+        "items": [
+          "eStatement & Notice Archival"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Master_Services_Agreement_2020.pdf": {
+    "contract_type": "Master Services Agreement",
+    "signed_date": "2020-05-20",
+    "effective_date": "2020-05-20",
+    "extraction_confidence": "high",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Amendment_No_1_-_Legacy_Fee_Alignment_2021.pdf": {
+    "contract_type": "Amendment No. 1 - Legacy Fee Alignment",
+    "signed_date": "2021-06-14",
+    "effective_date": "2021-06-14",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Amendment_No_2_-_Open_Banking_Addendum_2023.pdf": {
+    "contract_type": "Amendment No. 2 - Open Banking Addendum",
+    "signed_date": "2023-02-28",
+    "effective_date": "2023-02-28",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Amendment_No_3_-_Security_SLA_Update_2024.pdf": {
+    "contract_type": "Amendment No. 3 - Security & SLA Update",
+    "signed_date": "2024-11-11",
+    "effective_date": "2024-11-11",
+    "extraction_confidence": "high",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Instant Card Issuance Kiosk Support"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Purchase_Order_-_PO-2022-054_2022.pdf": {
+    "contract_type": "Purchase Order - PO-2022-054",
+    "signed_date": "2022-04-19",
+    "effective_date": "2022-04-19",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Card Services",
+        "items": [
+          "Instant Card Issuance Kiosk Support"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Purchase_Order_-_PO-2023-302_2023.pdf": {
+    "contract_type": "Purchase Order - PO-2023-302",
+    "signed_date": "2023-11-08",
+    "effective_date": "2023-11-08",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Purchase_Order_-_PO-2025-061_2025.pdf": {
+    "contract_type": "Purchase Order - PO-2025-061",
+    "signed_date": "2025-03-17",
+    "effective_date": "2025-03-17",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_License_Agreement_-_Digital_Banking_2020.pdf": {
+    "contract_type": "License Agreement - Digital Banking",
+    "signed_date": "2020-09-01",
+    "effective_date": "2020-09-01",
+    "extraction_confidence": "high",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Support",
+        "items": [
+          "Dedicated Premier Support Package"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Integration",
+        "items": [
+          "Open Banking API Gateway Tier"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_License_Agreement_-_Treasury_Suite_2023.pdf": {
+    "contract_type": "License Agreement - Treasury Suite",
+    "signed_date": "2023-07-14",
+    "effective_date": "2023-07-14",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Support",
+        "items": [
+          "Dedicated Premier Support Package"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Statement_of_Work_-_Core_Upgrade_2021.pdf": {
+    "contract_type": "Statement of Work - Core Upgrade",
+    "signed_date": "2021-03-05",
+    "effective_date": "2021-03-05",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Statement_of_Work_-_RTP_Integration_2024.pdf": {
+    "contract_type": "Statement of Work - RTP Integration",
+    "signed_date": "2024-05-23",
+    "effective_date": "2024-05-23",
+    "extraction_confidence": "high",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Order_Form_-_Debit_Issuing_2022.pdf": {
+    "contract_type": "Order Form - Debit Issuing",
+    "signed_date": "2022-10-03",
+    "effective_date": "2022-10-03",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Order_Form_-_Compliance_Pack_2024.pdf": {
+    "contract_type": "Order Form - Compliance Pack",
+    "signed_date": "2024-03-29",
+    "effective_date": "2024-03-29",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Support",
+        "items": [
+          "Dedicated Premier Support Package"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Real-Time Payments (RTP) Gateway"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Northbridge Credit Union/NCU_Renewal_Notice_-_2025_Extension_2025.pdf": {
+    "contract_type": "Renewal Notice - 2025 Extension",
+    "signed_date": "2025-01-08",
+    "effective_date": "2025-01-08",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Northbridge Credit Union",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "NCU_Master_Services_Agreement_2020.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Master_Services_Agreement_2022.pdf": {
+    "contract_type": "Master Services Agreement",
+    "signed_date": "2022-08-11",
+    "effective_date": "2022-08-11",
+    "extraction_confidence": "high",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Account Processing Per-Active-Account"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Amendment_No_1_-_ACH_Volume_Tiers_2023.pdf": {
+    "contract_type": "Amendment No. 1 - ACH Volume Tiers",
+    "signed_date": "2023-09-25",
+    "effective_date": "2023-09-25",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "BSA/AML Transaction Monitoring Suite"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Amendment_No_2_-_Fraud_API_Bundle_2025.pdf": {
+    "contract_type": "Amendment No. 2 - Fraud & API Bundle",
+    "signed_date": "2025-01-14",
+    "effective_date": "2025-01-14",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Purchase_Order_-_PO-2023-145_2023.pdf": {
+    "contract_type": "Purchase Order - PO-2023-145",
+    "signed_date": "2023-05-30",
+    "effective_date": "2023-05-30",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Document Services",
+        "items": [
+          "eStatement & Notice Archival"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Debit Card Issuing & Network Processing"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Purchase_Order_-_PO-2024-390_2024.pdf": {
+    "contract_type": "Purchase Order - PO-2024-390",
+    "signed_date": "2024-10-22",
+    "effective_date": "2024-10-22",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Card Services",
+        "items": [
+          "Instant Card Issuance Kiosk Support"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_License_Agreement_-_Core_Platform_2022.pdf": {
+    "contract_type": "License Agreement - Core Platform",
+    "signed_date": "2022-08-11",
+    "effective_date": "2022-08-11",
+    "extraction_confidence": "high",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Support",
+        "items": [
+          "Dedicated Premier Support Package"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Statement_of_Work_-_Branch_Conversion_2022.pdf": {
+    "contract_type": "Statement of Work - Branch Conversion",
+    "signed_date": "2022-09-15",
+    "effective_date": "2022-09-15",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "Data Migration & Mapping Services"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Order_Form_-_mRDC_Add-On_2023.pdf": {
+    "contract_type": "Order Form - mRDC Add-On",
+    "signed_date": "2023-12-06",
+    "effective_date": "2023-12-06",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Digital Account Opening Module"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Risk & Compliance",
+        "items": [
+          "Fraud Detection & Real-Time Alerts"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Professional Services",
+        "items": [
+          "One-Time Implementation & Conversion Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Order_Form_-_Annual_Support_2024.pdf": {
+    "contract_type": "Order Form - Annual Support",
+    "signed_date": "2024-07-19",
+    "effective_date": "2024-07-19",
+    "extraction_confidence": "medium",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Payments",
+        "items": [
+          "ACH Origination & Settlement Fee"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Mobile Remote Deposit Capture (mRDC)"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Commercial",
+        "items": [
+          "Treasury Management & Positive Pay"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Digital Channels",
+        "items": [
+          "Online & Mobile Banking Monthly Base"
+        ],
+        "subheaders": []
+      }
+    ]
+  },
+  "Silveroak Regional Bank/SRB_Renewal_Notice_-_Service_Term_2025.pdf": {
+    "contract_type": "Renewal Notice - Service Term",
+    "signed_date": "2025-02-10",
+    "effective_date": "2025-02-10",
+    "extraction_confidence": "high",
+    "parties": [
+      "Silveroak Regional Bank",
+      "Meridian Financial Technologies, Inc."
+    ],
+    "parent_references": [
+      "SRB_Master_Services_Agreement_2022.pdf"
+    ],
+    "section_structure": [
+      {
+        "product": "Core Processing",
+        "items": [
+          "Core Banking Platform Monthly Hosting"
+        ],
+        "subheaders": []
+      },
+      {
+        "product": "Payments",
+        "items": [
+          "Bill Pay Active User Fee"
+        ],
+        "subheaders": []
+      }
+    ]
+  }
+}

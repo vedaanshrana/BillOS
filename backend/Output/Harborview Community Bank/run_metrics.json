@@ -1,0 +1,236 @@
+[
+  {
+    "agent": "hierarchy",
+    "display": "Hierarchy Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 40.41,
+    "model": "gpt-5.2",
+    "input_tokens": 28675,
+    "output_tokens": 3657,
+    "total_tokens": 32332,
+    "calls": 10,
+    "status": "complete",
+    "per_model": {
+      "gpt-5.2": {
+        "calls": 10,
+        "input": 28675,
+        "output": 3657,
+        "total": 32332,
+        "requested_models": [
+          "gpt-5.2"
+        ],
+        "actual_models": [
+          "gpt-5.2"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "engagement_overview",
+    "display": "Engagement Overview Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 52.52,
+    "model": "gpt-5.2-2025-12-11",
+    "input_tokens": 33546,
+    "output_tokens": 3799,
+    "total_tokens": 37345,
+    "calls": 9,
+    "status": "complete",
+    "per_model": {
+      "gpt-5.2-2025-12-11": {
+        "calls": 9,
+        "input": 33546,
+        "output": 3799,
+        "total": 37345,
+        "requested_models": [
+          "gpt-5.2-2025-12-11"
+        ],
+        "actual_models": [
+          "gpt-5.2-2025-12-11"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "product_module",
+    "display": "Product Module Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 36.04,
+    "model": "gpt-5.2-2025-12-11",
+    "input_tokens": 29409,
+    "output_tokens": 2957,
+    "total_tokens": 32366,
+    "calls": 8,
+    "status": "complete",
+    "per_model": {
+      "gpt-5.2-2025-12-11": {
+        "calls": 8,
+        "input": 29409,
+        "output": 2957,
+        "total": 32366,
+        "requested_models": [
+          "gpt-5.2-2025-12-11"
+        ],
+        "actual_models": [
+          "gpt-5.2-2025-12-11"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "extraction",
+    "display": "Fee Description Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 98.77,
+    "model": "gpt-5.2-2025-12-11",
+    "input_tokens": 61609,
+    "output_tokens": 9669,
+    "total_tokens": 71278,
+    "calls": 16,
+    "status": "complete",
+    "per_model": {
+      "gpt-5.2-2025-12-11": {
+        "calls": 16,
+        "input": 61609,
+        "output": 9669,
+        "total": 71278,
+        "requested_models": [
+          "gpt-5.2-2025-12-11"
+        ],
+        "actual_models": [
+          "gpt-5.2-2025-12-11"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "material_match",
+    "display": "Material Code Matching Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 20.54,
+    "model": "gpt-4.1-2025-04-14",
+    "input_tokens": 13596,
+    "output_tokens": 2558,
+    "total_tokens": 16154,
+    "calls": 5,
+    "status": "complete",
+    "per_model": {
+      "gpt-4.1-2025-04-14": {
+        "calls": 5,
+        "input": 13596,
+        "output": 2558,
+        "total": 16154,
+        "requested_models": [
+          "gpt-4.1-2025-04-14"
+        ],
+        "actual_models": [
+          "gpt-4.1-2025-04-14"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "material_validation",
+    "display": "Invoice Validated Material Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 15.97,
+    "model": "gpt-4.1-2025-04-14",
+    "input_tokens": 19081,
+    "output_tokens": 2950,
+    "total_tokens": 22031,
+    "calls": 4,
+    "status": "complete",
+    "per_model": {
+      "gpt-4.1-2025-04-14": {
+        "calls": 4,
+        "input": 19081,
+        "output": 2950,
+        "total": 22031,
+        "requested_models": [
+          "gpt-4.1-2025-04-14"
+        ],
+        "actual_models": [
+          "gpt-4.1-2025-04-14"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "cpi",
+    "display": "CPI Terms Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 7.93,
+    "model": "gpt-4o-mini",
+    "input_tokens": 9313,
+    "output_tokens": 983,
+    "total_tokens": 10296,
+    "calls": 3,
+    "status": "complete",
+    "per_model": {
+      "gpt-4o-mini": {
+        "calls": 3,
+        "input": 9313,
+        "output": 983,
+        "total": 10296,
+        "requested_models": [
+          "gpt-4o-mini"
+        ],
+        "actual_models": [
+          "gpt-4o-mini"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "termination",
+    "display": "Termination Clause Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 10.82,
+    "model": "gpt-4o-mini",
+    "input_tokens": 11523,
+    "output_tokens": 1543,
+    "total_tokens": 13066,
+    "calls": 3,
+    "status": "complete",
+    "per_model": {
+      "gpt-4o-mini": {
+        "calls": 3,
+        "input": 11523,
+        "output": 1543,
+        "total": 13066,
+        "requested_models": [
+          "gpt-4o-mini"
+        ],
+        "actual_models": [
+          "gpt-4o-mini"
+        ]
+      }
+    }
+  },
+  {
+    "agent": "mnr_template",
+    "display": "Billing Setup Template Agent",
+    "timestamp": "2026-12-18T14:22:00",
+    "runtime_s": 81.02,
+    "model": "gpt-5.2-2025-12-11",
+    "input_tokens": 44167,
+    "output_tokens": 5434,
+    "total_tokens": 49601,
+    "calls": 12,
+    "status": "complete",
+    "per_model": {
+      "gpt-5.2-2025-12-11": {
+        "calls": 12,
+        "input": 44167,
+        "output": 5434,
+        "total": 49601,
+        "requested_models": [
+          "gpt-5.2-2025-12-11"
+        ],
+        "actual_models": [
+          "gpt-5.2-2025-12-11"
+        ]
+      }
+    }
+  }
+]
