@@ -2,7 +2,12 @@
 
 **Document Type:** Product Requirements & Technical Specification (README)  
 **Version:** `1.0` (Interactive Demo Edition)  
-**Status:** Active — Ready for Deployment  
+**Status:** Active — Deployed  
+**Live Deployment:** [https://billos-portfolio-demo.onrender.com](https://billos-portfolio-demo.onrender.com)
+
+> *Note: Free-tier hosting may take 30–60 seconds to wake up on the first request after inactivity.*
+
+![BillOS Dashboard](docs/screenshots/dashboard.png)
 
 ---
 
